@@ -1,0 +1,51 @@
+{
+  "validation": {
+    "base_rate": {
+      "roc_auc": 0.5,
+      "pr_auc": 0.118,
+      "late_caught_in_top10pct": 0.1,
+      "base_late_rate": 0.118
+    },
+    "logistic_regression": {
+      "roc_auc": 0.626,
+      "pr_auc": 0.187,
+      "late_caught_in_top10pct": 0.194,
+      "base_late_rate": 0.118
+    },
+    "gradient_boosting": {
+      "roc_auc": 0.604,
+      "pr_auc": 0.178,
+      "late_caught_in_top10pct": 0.176,
+      "base_late_rate": 0.118
+    }
+  },
+  "test": {
+    "base_rate": {
+      "roc_auc": 0.5,
+      "pr_auc": 0.044,
+      "late_caught_in_top10pct": 0.1,
+      "base_late_rate": 0.044
+    },
+    "logistic_regression": {
+      "roc_auc": 0.71,
+      "pr_auc": 0.101,
+      "late_caught_in_top10pct": 0.245,
+      "base_late_rate": 0.044
+    },
+    "gradient_boosting": {
+      "roc_auc": 0.676,
+      "pr_auc": 0.081,
+      "late_caught_in_top10pct": 0.21,
+      "base_late_rate": 0.044
+    }
+  },
+  "selected_model": "logistic_regression",
+  "top_features": {
+    "promised_days": 0.0404,
+    "seller_state": 0.0187,
+    "seller_late_rate_90d": 0.0152,
+    "customer_state": 0.0061,
+    "n_items": 0.0012,
+    "n_sellers": 0.001
+  }
+}

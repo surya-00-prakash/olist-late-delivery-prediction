@@ -1,0 +1,7 @@
+data/raw/*
+data/processed/*
+!data/raw/README.md
+__pycache__/
+.venv/
+.vscode/
+*.pkl

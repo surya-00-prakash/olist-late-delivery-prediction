@@ -1,0 +1,22 @@
+{
+  "orders": 96189,
+  "late_rate": 0.0679,
+  "worst_months": {
+    "2018-03": 19.0,
+    "2018-02": 14.1,
+    "2017-11": 12.4
+  },
+  "avg_review_on_time": 4.28,
+  "avg_review_late": 2.26,
+  "pct_1star_on_time": 6.8,
+  "pct_1star_late": 54.1,
+  "worst_states": {
+    "CE": 13.8,
+    "BA": 12.2,
+    "RJ": 12.1
+  },
+  "median_promised_days": 23.2,
+  "median_actual_days": 10.2,
+  "late_pct_same_state": 4.5,
+  "late_pct_cross_state": 8.1
+}
